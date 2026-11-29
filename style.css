@@ -744,7 +744,7 @@ footer {
     color: #ffffff;
     font-size: 13px;
     font-weight: 600;
-    padding: 7px 16px;
+    padding: 10px 22px;
     border-radius: 20px;
     border-right: 3px solid var(--yellow);
     border-bottom: 3px solid var(--yellow);
@@ -1800,7 +1800,7 @@ nav a.btn-register,
 [data-theme="dark"] nav a.btn-register {
     border: 1px solid var(--yellow);
     border-right: 2px solid var(--yellow);
-    border-bottom: 2px solid var(--yellow);
+    border-bottom: 3px solid var(--yellow);
 }
 
 nav a.btn-register:hover,
@@ -1811,7 +1811,7 @@ nav a.btn-register:hover,
 .wa-card-cta {
     border: 1px solid var(--yellow);
     border-right: 2px solid var(--yellow);
-    border-bottom: 2px solid var(--yellow);
+    border-bottom: 3px solid var(--yellow);
 }
 
 .wa-card-link:hover .wa-card-cta {
