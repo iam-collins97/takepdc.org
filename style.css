@@ -1218,7 +1218,7 @@ nav a.btn-register:hover,
 }
 
 .policy-note {
-    background: #f4f4f4;
+    background: var(--soft);
     border-left: 4px solid var(--yellow);
     padding: 14px 18px;
     border-radius: 6px;
