@@ -1802,3 +1802,17 @@ nav a.btn-register:hover,
 .wa-card-link:hover .wa-card-cta {
     border-color: var(--navy);
 }
+
+/* ===== Smaller moon/sun and menu buttons on phones ===== */
+@media (max-width: 768px) {
+    .theme-toggle {
+        width: 30px;
+        height: 30px;
+        font-size: 13px;
+        border-width: 1.5px;
+    }
+
+    .menu-toggle {
+        font-size: 22px;
+    }
+}
