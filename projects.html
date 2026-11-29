@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects | TAKEPDC 2027</title>
+    <meta name="description" content="Where we started: the 2026 East Africa Peace Debate Championship, hosted by The Living Smile International in Arusha, Tanzania.">
+    <meta name="theme-color" content="#f7ab49">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+    <header>
+        <img src="images/logo.png" alt="The Living Smile International logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="projects.html">Our Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="registration.html" class="btn-register">Registration</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button class="theme-toggle" id="theme-toggle" aria-label="Switch between light and dark mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open the menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="project-hero">
+        <span class="eyebrow">Our Projects</span>
+        <h1>Where we started</h1>
+        <p class="tagline">A small step can change lots of lives. This is the championship where our debate journey began.</p>
+    </section>
+
+    <section class="project-body">
+        <article class="project-card">
+            <h2>East Africa Peace Debate Championship 2026</h2>
+
+            <div class="project-facts">
+                <div class="fact"><i class="fa-regular fa-calendar"></i><strong>When</strong><span>August 2026</span></div>
+                <div class="fact"><i class="fa-solid fa-location-dot"></i><strong>Where</strong><span>Institute of Accountancy Arusha (IAA), Tanzania</span></div>
+                <div class="fact"><i class="fa-solid fa-people-group"></i><strong>Hosted by</strong><span>The Living Smile International</span></div>
+            </div>
+
+            <p>The East Africa Peace Debate Championship (EAPDC 2026) was the first championship hosted by The Living Smile International (LSI), a non-governmental organization registered in Tanzania. It was held at the Institute of Accountancy Arusha (IAA) and brought students together to build bridges through dialogue and understanding.</p>
+            <p>LSI has influenced thousands of students across the country by providing basic school education equipment and engaging them in climate action. It has also exposed more than 85 schools to the debate platform. EAPDC 2026 turned that work into a stage where young people could speak, listen and learn to disagree without disrespect.</p>
+            <p>What we learned in Arusha shaped everything that followed, including the Tanzania &amp; Kenya Peace Debate Championship (TAKEPDC 2027), where a generation will fight with ideas and not weapons.</p>
+
+            <div class="project-stats">
+                <div class="stat"><strong>85+</strong><span>schools exposed to the debate platform</span></div>
+                <div class="stat"><strong>1000s</strong><span>of students reached across the country</span></div>
+                <div class="stat"><strong>2026</strong><span>EAPDC hosted in Arusha</span></div>
+            </div>
+
+            <div class="project-actions">
+                <a href="https://rackpixel.pixieset.com/eastafricapeacedebatechampionship2026/" class="btn btn-navy" target="_blank" rel="noopener"><i class="fa-solid fa-images"></i> View full gallery</a>
+                <a href="registration.html" class="btn btn-navy"><i class="fa-solid fa-arrow-right"></i> Join TAKEPDC 2027</a>
+            </div>
+        </article>
+    </section>
+
+    <section class="photo-section" id="photos">
+        <h2 class="section-heading">Moments from EAPDC 2026</h2>
+
+        <!-- One button per day. To add Day 5, copy a line and change the number. -->
+        <div class="day-tabs" id="day-tabs" role="tablist" aria-label="Choose a day">
+            <button type="button" class="day-tab active" data-folder="images/EAPDC/day-1">Day 1</button>
+            <button type="button" class="day-tab" data-folder="images/EAPDC/day-2">Day 2</button>
+            <button type="button" class="day-tab" data-folder="images/EAPDC/day-3">Day 3</button>
+            <button type="button" class="day-tab" data-folder="images/EAPDC/day-4">Day 4</button>
+        </div>
+
+        <div class="photo-grid" id="photo-grid"></div>
+
+        <!-- Page numbers 1, 2, 3 ... appear here -->
+        <div class="pager" id="pager" aria-label="Photo pages"></div>
+
+        <p class="photo-note"><a href="https://rackpixel.pixieset.com/eastafricapeacedebatechampionship2026/" class="btn btn-navy" target="_blank" rel="noopener"><i class="fa-solid fa-images"></i> See every photo in the gallery</a></p>
+    </section>
+
+    <!-- Full-size photo viewer -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+        <button type="button" class="lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+        <button type="button" class="lb-prev" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+        <img id="lb-img" src="" alt="">
+        <button type="button" class="lb-next" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <div class="wa-widget">
+        <div class="wa-card" id="wa-card">
+            <a href="https://wa.me/255752581735" class="wa-card-link" target="_blank">
+                <span class="wa-card-icon"><i class="fa-brands fa-whatsapp"></i></span>
+                <span class="wa-card-text">
+                    <strong>Hey there <i class="fa-solid fa-hand hand-icon"></i></strong>
+                    <span>Do you have a question about TAKEPDC 2027? Chat with us on WhatsApp.</span>
+                    <span class="wa-card-cta">Book Consultation</span>
+                </span>
+            </a>
+            <button class="wa-close" id="wa-close" aria-label="Close">&times;</button>
+        </div>
+        <a href="https://wa.me/255752581735" class="wa-button" target="_blank" aria-label="Chat with us on WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="wa-dot"></span>
+        </a>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>TAKEPDC 2027</h3>
+                <p>The Tanzania and Kenya Peace Debate Championship, hosted by The Living Smile International in Arusha, Tanzania, from 13th to 15th June 2027.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="about.html">About Us</a></p>
+                <p><a href="projects.html">Our Projects</a></p>
+                <p><a href="contact.html">Contact</a></p>
+                <p><a href="registration.html">Registration</a></p>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <p><a href="https://wa.me/255752581735">WhatsApp: +255 752 581 735</a></p>
+                <p><a href="mailto:info@takepdc.africa">Email: info@takepdc.africa</a></p>
+                <p><a href="https://www.takepdc.africa">Website: www.takepdc.africa</a></p>
+                <p><a href="https://www.instagram.com/the_living_smile4">Instagram: the_living_smile4</a></p>
+                <p>Usa River, Arusha, Tanzania</p>
+            </div>
+        </div>
+        <p class="footer-bottom">&copy; 2026 The Living Smile International. All rights reserved.</p>
+        <p class="footer-legal"><a href="privacy.html">Privacy Policy</a> <span>|</span> <a href="terms.html">Terms and Conditions</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

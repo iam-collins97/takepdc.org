@@ -9,15 +9,16 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
-           <header>
+    <header>
         <img src="images/logo.png" alt="The Living Smile International logo">
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
+                <li><a href="projects.html">Our Projects</a></li>
                 <li><a href="contact.html">Contact</a></li>
                 <li><a href="registration.html" class="btn-register">Registration</a></li>
             </ul>
@@ -31,19 +32,32 @@
             </button>
         </div>
     </header>
-    <section class="hero">
+
+    <section class="hero" id="hero">
+        <div class="hero-slides" id="hero-slides">
+            <div class="hero-slide active" style="background-image: url('images/slides/slide-1.jpg')"></div>
+            <div class="hero-slide" data-src="images/slides/slide-2.jpg"></div>
+            <div class="hero-slide" data-src="images/slides/slide-3.jpg"></div>
+            <div class="hero-slide" data-src="images/slides/slide-4.jpg"></div>
+            <div class="hero-slide" data-src="images/slides/slide-5.jpg"></div>
+            <div class="hero-slide" data-src="images/slides/slide-6.jpg"></div>
+        </div>
+
         <div class="hero-content">
             <p class="hero-tag">TAKEPDC 2027</p>
             <h1>Tanzania &amp; Kenya Peace Debate Championship</h1>
             <p>The Clash for Fact: Misinformation and Disinformation in the Digital Era</p>
-                        <div class="hero-buttons">
+            <div class="hero-buttons">
                 <a href="about.html" class="btn btn-outline"><i class="fa-solid fa-circle-info"></i> About Us</a>
                 <a href="registration.html" class="btn btn-primary">Register Now <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="https://rackpixel.pixieset.com/eastafricapeacedebatechampionship2026/" class="btn btn-outline" target="_blank" rel="noopener"><i class="fa-solid fa-images"></i> View Gallery</a>
             </div>
         </div>
+
+        <div class="hero-dots" id="hero-dots"></div>
     </section>
 
-        <div class="wa-widget">
+    <div class="wa-widget">
         <div class="wa-card" id="wa-card">
             <a href="https://wa.me/255752581735" class="wa-card-link" target="_blank">
                 <span class="wa-card-icon"><i class="fa-brands fa-whatsapp"></i></span>
@@ -71,6 +85,7 @@
                 <h3>Quick Links</h3>
                 <p><a href="index.html">Home</a></p>
                 <p><a href="about.html">About Us</a></p>
+                <p><a href="projects.html">Our Projects</a></p>
                 <p><a href="contact.html">Contact</a></p>
                 <p><a href="registration.html">Registration</a></p>
             </div>
@@ -83,9 +98,9 @@
                 <p>Usa River, Arusha, Tanzania</p>
             </div>
         </div>
-               <p class="footer-bottom">&copy; 2026 The Living Smile International. All rights reserved.</p>
+        <p class="footer-bottom">&copy; 2026 The Living Smile International. All rights reserved.</p>
         <p class="footer-legal"><a href="privacy.html">Privacy Policy</a> <span>|</span> <a href="terms.html">Terms and Conditions</a></p>
-            </footer>
-        <script src="script.js"></script>
+    </footer>
+    <script src="script.js"></script>
 </body>
 </html>
