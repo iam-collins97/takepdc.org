@@ -1775,3 +1775,30 @@ nav a.btn-register:hover,
         display: none;
     }
 }
+
+/* ===== Thin border on all dark blue buttons ===== */
+.btn-navy {
+    border: 1px solid var(--yellow);
+}
+
+[data-theme="dark"] .btn-navy {
+    border: 1px solid var(--navy);
+}
+
+nav a.btn-register,
+[data-theme="dark"] nav a.btn-register {
+    border: 1px solid var(--yellow);
+}
+
+nav a.btn-register:hover,
+[data-theme="dark"] nav a.btn-register:hover {
+    border-color: var(--navy);
+}
+
+.wa-card-cta {
+    border: 1px solid var(--yellow);
+}
+
+.wa-card-link:hover .wa-card-cta {
+    border-color: var(--navy);
+}
