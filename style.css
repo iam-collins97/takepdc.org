@@ -1721,3 +1721,57 @@ nav a.btn-register:hover,
     .lightbox .lb-prev { left: 8px; }
     .lightbox .lb-next { right: 8px; }
 }
+
+/* ===== Thinner button borders ===== */
+
+/* Homepage buttons */
+.hero-buttons .btn-primary {
+    border: 1px solid var(--yellow);
+    border-right: 3px solid #ffffff;
+    border-bottom: 3px solid #ffffff;
+}
+
+.hero-buttons .btn-outline {
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-right: 3px solid var(--yellow);
+    border-bottom: 3px solid var(--yellow);
+}
+
+/* Our Projects buttons, day buttons and page numbers */
+.btn-navy {
+    border: 1px solid var(--navy);
+    border-right: 3px solid var(--yellow);
+    border-bottom: 3px solid var(--yellow);
+}
+
+.day-tab {
+    border-width: 1px;
+}
+
+.pager button {
+    border-width: 1px;
+}
+
+/* ===== Smaller, neater hero buttons on phones ===== */
+@media (max-width: 600px) {
+    .hero-buttons {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 22px;
+    }
+
+    .hero-buttons .btn {
+        width: auto;
+        max-width: none;
+        padding: 9px 16px;
+        font-size: 13px;
+        letter-spacing: 0.5px;
+        border-radius: 30px;
+    }
+
+    .hero-buttons .btn i {
+        display: none;
+    }
+}
