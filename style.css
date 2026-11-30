@@ -2183,17 +2183,54 @@ html {
 .intro-links a:hover {
     color: var(--blue);
 }
-/* ===== Lift hero content, dots and arrow on phones ===== */
+/* ===== Hero fits exactly one phone screen ===== */
 @media (max-width: 768px) {
     .hero {
-        padding-bottom: 270px;
+        height: 100svh;
+        min-height: 0;
+        padding: 0 20px 120px 20px;
     }
 
     .hero-dots {
-        bottom: 190px;
+        bottom: 78px;
     }
 
     .hero-scroll {
-        bottom: 140px;
+        bottom: 28px;
+    }
+}
+
+/* Smaller text on short screens */
+@media (max-width: 768px) and (max-height: 700px) {
+    .hero-content h1 {
+        font-size: 24px;
+    }
+
+    .hero-content .hero-tag {
+        font-size: 14px;
+        letter-spacing: 3px;
+    }
+
+    .hero-content .hero-theme {
+        font-size: 15px;
+        margin-top: 10px;
+    }
+
+    .hero-content .hero-info {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        margin-top: 16px;
+    }
+}
+/* ===== Dates and venue on two clean lines (phones) ===== */
+@media (max-width: 768px) {
+    .hero-content .hero-info .accent {
+        display: block;
+    }
+
+    .hero-content .hero-sep {
+        display: none;
     }
 }
