@@ -2234,3 +2234,30 @@ html {
         display: none;
     }
 }
+/* ===== Yellow buttons with a thin dark blue edge, bottom and right ===== */
+nav a.btn-register,
+[data-theme="dark"] nav a.btn-register,
+.hero-buttons .btn-primary,
+.wa-card-cta {
+    background-color: var(--yellow);
+    color: var(--navy);
+    border: 1px solid var(--yellow);
+    border-right: 2px solid var(--navy);
+    border-bottom: 2px solid var(--navy);
+}
+
+nav a.btn-register:hover,
+[data-theme="dark"] nav a.btn-register:hover,
+.wa-card-link:hover .wa-card-cta {
+    background-color: var(--navy);
+    color: #ffffff;
+    border-color: var(--navy);
+}
+
+.hero-buttons .btn-primary:hover {
+    background-color: #ffffff;
+    color: var(--navy);
+    border-color: #ffffff;
+    border-right-color: var(--navy);
+    border-bottom-color: var(--navy);
+}
