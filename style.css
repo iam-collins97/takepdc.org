@@ -2186,14 +2186,14 @@ html {
 /* ===== Lift hero content, dots and arrow on phones ===== */
 @media (max-width: 768px) {
     .hero {
-        padding-bottom: 160px;
+        padding-bottom: 230px;
     }
 
     .hero-dots {
-        bottom: 100px;
+        bottom: 150px;
     }
 
     .hero-scroll {
-        bottom: 56px;
+        bottom: 100px;
     }
 }
