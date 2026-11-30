@@ -2001,3 +2001,99 @@ nav a.btn-register:hover,
         box-shadow: none;
     }
 }
+/* ===== Simple hero buttons ===== */
+.hero-buttons .btn {
+    border-radius: 8px;
+    letter-spacing: 0.5px;
+    animation: none;
+    box-shadow: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.hero-buttons .btn-primary {
+    background-color: var(--yellow);
+    color: var(--navy);
+    border: 1px solid var(--yellow);
+}
+
+.hero-buttons .btn-primary:hover {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: var(--navy);
+    transform: none;
+}
+
+.hero-buttons .btn-outline {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+}
+
+.hero-buttons .btn-outline:hover {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: var(--navy);
+    transform: none;
+}
+/* ===== Calmer WhatsApp card and button ===== */
+.wa-card-cta,
+.wa-card-link:hover .wa-card-cta {
+    border: none;
+    border-radius: 8px;
+}
+
+.wa-card-link:hover .wa-card-cta {
+    background-color: var(--yellow);
+    color: var(--navy);
+}
+
+.wa-button {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.hand-icon {
+    animation: none;
+    filter: none;
+}
+/* ===== No jumping cards ===== */
+.about-box:hover,
+.info-card:hover,
+.outcome-card:hover,
+.intro-box:hover,
+.photo-item:hover,
+.btn-navy:hover,
+.day-tab:hover,
+.wa-button:hover {
+    transform: none;
+}
+
+.about-box:hover,
+.outcome-card:hover {
+    box-shadow: 0 4px 20px rgba(32, 41, 91, 0.1);
+}
+
+.intro-box:hover {
+    box-shadow: 0 4px 20px rgba(32, 41, 91, 0.2);
+}
+
+.photo-item:hover {
+    box-shadow: 0 4px 16px rgba(32, 41, 91, 0.12);
+}
+
+.info-card:hover,
+.day-tab:hover,
+.org-description:hover,
+.reg-details:hover {
+    box-shadow: none;
+}
+/* ===== Calm host photo and name tag ===== */
+.host-photo {
+    animation: none;
+    border: 3px solid var(--yellow);
+}
+
+.host-name {
+    animation: none;
+    border: none;
+    border-radius: 8px;
+}
