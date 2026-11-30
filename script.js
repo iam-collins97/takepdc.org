@@ -37,9 +37,36 @@ if (themeButton) {
 const menuButton = document.getElementById("menu-toggle");
 const nav = document.querySelector("nav");
 
+function updateMenuIcon() {
+    if (!menuButton || !nav) {
+        return;
+    }
+    const icon = menuButton.querySelector("i");
+    if (nav.classList.contains("open")) {
+        icon.className = "fa-solid fa-xmark";
+    } else {
+        icon.className = "fa-solid fa-bars";
+    }
+}
+
 if (menuButton && nav) {
     menuButton.addEventListener("click", function () {
         nav.classList.toggle("open");
+        updateMenuIcon();
+    });
+
+    nav.addEventListener("click", function (event) {
+        if (event.target === nav) {
+            nav.classList.remove("open");
+            updateMenuIcon();
+        }
+    });
+
+    nav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            nav.classList.remove("open");
+            updateMenuIcon();
+        });
     });
 }
 
