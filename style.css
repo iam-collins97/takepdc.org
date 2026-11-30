@@ -2183,3 +2183,17 @@ html {
 .intro-links a:hover {
     color: var(--blue);
 }
+/* ===== Lift hero content, dots and arrow on phones ===== */
+@media (max-width: 768px) {
+    .hero {
+        padding-bottom: 160px;
+    }
+
+    .hero-dots {
+        bottom: 100px;
+    }
+
+    .hero-scroll {
+        bottom: 56px;
+    }
+}
