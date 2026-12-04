@@ -2268,3 +2268,39 @@ nav a.btn-register,
 .wa-card-cta {
     border-radius: 30px;
 }
+
+/* ===== Our Theme page ===== */
+.project-card h2:not(:first-child) {
+    margin: 48px 0 22px 0;
+}
+
+.project-card ul {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 0 0 18px 0;
+    padding-left: 24px;
+}
+
+.project-card li {
+    margin-bottom: 8px;
+}
+
+.project-card li::marker {
+    color: var(--yellow);
+}
+
+.theme-message {
+    background-color: var(--navy);
+    border-left: 6px solid var(--yellow);
+    border-radius: 10px;
+    padding: 28px 32px;
+    margin: 0 0 30px 0;
+}
+
+.project-card .theme-message p {
+    color: #ffffff;
+    font-size: 20px;
+    font-style: italic;
+    text-align: center;
+    margin: 0;
+}
