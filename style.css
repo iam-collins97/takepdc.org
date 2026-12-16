@@ -38,9 +38,9 @@ header {
 }
 
 header img {
-    width: 280px;
+    width: auto;
     height: 90px;
-    object-fit: cover;
+    object-fit: contain;
 }
 
 nav {
@@ -1045,8 +1045,8 @@ nav a.btn-register:hover,
         padding: 10px 20px;
     }
 
-    header img {
-        width: 190px;
+        header img {
+        width: auto;
         height: 60px;
     }
 
